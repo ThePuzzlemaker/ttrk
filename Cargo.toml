@@ -28,5 +28,5 @@ version = "4.2.4"
 features = ["derive"]
 
 [dependencies.time]
-version = "0.3.11"
+version = "0.3.47"
 features = ["parsing", "serde", "local-offset", "formatting", "macros", "serde-well-known"]
